@@ -7,7 +7,7 @@ import { palette } from "@/lib/tokens";
 
 export const metadata: Metadata = {
   title: "Privacy — Krain Studio",
-  description: "How Krain Studio handles personal information and calendar-sync data.",
+  description: "How Krain Studio handles personal information.",
 };
 
 const sectionStyle = { maxWidth: 760, margin: "0 0 30px", fontSize: 17, lineHeight: 1.65, opacity: 0.86 };
@@ -30,15 +30,6 @@ export default function PrivacyPage() {
           We do not sell personal information or use it for advertising.
         </section>
         <section style={sectionStyle}>
-          The private calendar sync reads invitations from 2 work inboxes and copies them into the owner&apos;s Gmail calendar.
-          It never sends email, writes to Outlook, or copies guest email addresses into Google.
-        </section>
-        <section style={sectionStyle}>
-          Calendar access tokens, invitation links, and mailbox positions are encrypted or stored on Krain Studio&apos;s private server.
-          They are not stored in BuildSales, shared with third parties, or used for any purpose other than this calendar sync.
-        </section>
-        <section style={sectionStyle}>
-          You can stop the sync at any time by disconnecting the calendars. Linked sync data can then be removed on request.
           For privacy questions, contact <a href="mailto:matt@krain.studio" style={{ color: "inherit" }}>matt@krain.studio</a>.
         </section>
       </article>
